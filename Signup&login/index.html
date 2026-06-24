@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Login System</title>
+
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <section class="d-flex justify-content-center align-items-center vh-100 bg-dark">
+
+        <div class="card w-25 text-center h-50 bg-dark text-white">
+            <div class="card-body ">
+              <h5 class="card-title text-info fs-3">Smart Login System</h5>
+              <div class="py-3 my-3">
+             
+             
+                <input id="userName" type="text" placeholder="Enter your name" class="w-100 my-2 py-1 bg-dark focus-ring-info text-light border-light border-1 rounded-2">
+                <p class="d-none" id="msgName">"Username must start with a letter and contain 3-20 characters (letters, numbers, and _ only)."</p>
+             
+             
+                <input id="userEmail" type="email" placeholder="Enter your email" class="w-100 my-2 py-1 bg-dark focus-ring-info text-light border-light border-1 rounded-2">
+             <p class="d-none" id="msgEmail">"Please enter a valid email address."</p>
+             
+              <input id="userPassword" type="password" placeholder="Enter password" class="w-100 my-2 py-1 bg-dark focus-ring-info text-light border-light border-1 rounded-2">
+           <p class="d-none" id="msgPassword">"Password must be at least 8 characters and include uppercase, lowercase, number, and special character."</p>
+           
+            </div>
+             
+            <button onclick="addUser()" class="btn btn-outline-info w-100">
+              Sign Up
+          </button>
+              
+             <a href="login.html" class="text-decoration-none text-light py-2">You have an account? SignIn</a>
+            </div>
+          </div>
+
+    </section>
+
+
+    
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,424 @@
+body {
+    margin: 0;
+}
+
+.side{
+    width: 42px;
+    height: 85px;
+    position: fixed;
+    right: 0;
+    top: 200px;
+    background-color: #FFFFFF;
+}
+
+.header {
+    background-image: url(../images/drew-coffman-1872.jpg);
+    height: 130vh;
+    text-align: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.header .logo {
+    float: left;
+    margin-top: 30px;
+    margin-left: 80px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 32px;
+}
+
+.clear {
+    clear: both;
+}
+
+.header .logo a {
+    color: white;
+    text-decoration: none;
+    
+}
+
+.header .nav {
+    float: right;
+    color: white;
+    margin-right: 100px;
+    margin-top: 30px;
+}
+
+.nav a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+.header .content {
+    color: white;
+    padding-top: 250px;
+    text-align: center;
+}
+.header .contact span , p{
+    font-family: 'Alegreya Sans', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 41px;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.header .content button {
+    padding: 20px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    border-radius: 5px;
+}
+
+.header .content .btn {
+    background-color: #8E7754;
+    border: 0;
+    margin: 10px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 76px;
+    margin: 20px 0;
+    color: rgb(255, 255, 255);
+}
+
+.header .content .animate {
+    height: 50px;
+    border: 2px solid white;
+    border-radius: 24px;
+    width: 32px;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.header.content p {
+    font-size: 60px;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.section2 {
+    overflow: hidden;
+}
+
+.section2 .Who {
+    color: rgb(104, 104, 104);
+    margin: auto;
+    display: inline-block;
+
+    /* background-color: antiquewhite; */
+}
+
+.section2 .Who p {
+    margin-bottom: 20px;
+    margin-top: 0px;
+    font-family: 'Alegreya Sans', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 32px;
+    color: rgb(104, 104, 104);
+}
+
+.section2 .Who h2 {
+    margin-bottom: 20px;
+    margin-top: 0px;
+    font-family: 'Alegreya', serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 44px;
+    color: rgb(48, 48, 48);
+}
+
+.section2 .img2 {
+    width: 400px;
+    padding: 100px 0 0 80px;
+    display: inline-block;
+}
+
+.section2 .img2 img {
+    width: 100%;
+}
+
+.section2 .Who {
+    float: right;
+    width: 350px;
+    margin: 80px 80px 0 80px;
+}
+
+.section2 .Who span {
+    float: right;
+    margin: 10px 55px 0 0;
+}
+
+.section2 .Who .s1 {
+    margin-right: 120px;
+}
+
+.section2 .Who .s3 {
+    margin-right: 150px;
+}
+
+.section2 .Who .s4 {
+    margin-right: 92px;
+}
+
+.section3 {
+    margin-top: 60px;
+    background-color: #F8F8F8;
+    width: 100%;
+    overflow: hidden;
+    padding: 80px 0 40px;
+}
+
+.section3 .img3 {
+    width: 450px;
+    float: right;
+    margin-right: 50px;
+}
+
+.section3 .img3 img {
+    width: 100%;
+}
+
+.section3 .our-location {
+    display: inline-block;
+    width: 410px;
+    margin-left: 60px;
+    color: rgb(104, 104, 104);
+    margin-top: 10px;
+}
+
+.section3 .our-location p {
+    margin-bottom: 60px;
+    margin-top: 0px;
+    font-family: 'Alegreya Sans', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16.5px;
+    line-height: 32px;
+    color: rgb(104, 104, 104);
+}
+
+.section3 .our-location h2 {
+    margin-bottom: 30px;
+    margin-top: 0px;
+    font-family: 'Alegreya', serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 44px;
+    color: rgb(48, 48, 48);
+}
+
+.section4 {
+    text-align: center;
+    overflow: hidden;
+    margin-top: 60px;
+}
+
+.section4 .box .item {
+    width: 28%;
+    padding-left: 40px;
+    float: left;
+}
+
+.section4 .box .item img {
+    width: 100%;
+}
+
+.section4 h3 {
+    font-family: 'Alegreya', serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 41px;
+    color: rgb(48, 48, 48);
+}
+
+.section4 .special {
+    font-family: 'Alegreya Sans', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    color: rgb(136, 136, 136);
+    margin-top: 10px;
+}
+
+.section4 .box {
+    margin-top: 70px;
+}
+
+.section4 .box span {
+    font-family: 'Alegreya', serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 30px;
+    color: rgb(48, 48, 48);
+    margin-top: 15px;
+}
+
+.section4 .box p {
+    font-family: 'Alegreya Sans', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 32px;
+    color: rgb(104, 104, 104);
+}
+
+.section5 {
+    margin: 60px 60px 0 0;
+    background-color: #F8F8F8;
+    overflow: hidden;
+    padding-bottom: 80px;
+    width: 100%;
+}
+
+.section5 iframe {
+    margin: 80px 40px 0 0;
+    width: 400px;
+    height: 480px;
+    border: 0;
+    float: right;
+}
+
+.section5 .contact {
+    float: left;
+    width: 450px;
+    margin: 70px 0 0 60px;
+}
+
+
+/* .section5 .contact .manage {
+    float: left;
+    background-color: #8E7754;
+} */
+
+.section5 .contact .manage img {
+    display: block;
+}
+
+.section5 .contact .manage {
+    float: left;
+}
+
+.section5 .contact .manage .i {
+    padding: 15px;
+}
+
+
+/* .section5 .contact .i3 {
+    padding-top: 10px;
+} */
+
+
+/* .section5 .contact .i4 {
+    padding-top: 10px;
+} */
+
+.section5 .contact .sp {
+    /* float: right; */
+}
+
+.section5 .contact .sp span {
+    display: block;
+    padding: 10px;
+    font-family: 'Alegreya Sans', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 32px;
+    color: rgb(104, 104, 104);
+}
+
+.section5 .contact .sp .sp1 {
+    padding: 18px;
+}
+
+.section5 .contact h2 {
+    font-family: 'Alegreya', serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 44px;
+    color: rgb(48, 48, 48);
+}
+
+.section5 .contact p {
+    font-family: 'Alegreya Sans', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 32px;
+    color: rgb(104, 104, 104);
+}
+
+.section6 {
+    background-color: #403D38;
+    overflow: hidden;
+    padding: 50px;
+}
+
+.section6 .item {
+    width: 24%;
+    float: left;
+    padding-right: 5px;
+}
+
+.section6 .item h4 {
+    font-family: 'Alegreya', serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 25px;
+    color: rgb(255, 255, 255);
+}
+
+.section6 .item p {
+    font-family: 'Alegreya Sans', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 30px;
+    color:#96968A;
+}
+.item2 {
+    padding-left:5px ;
+}
+.item4{
+    padding: 10px;
+}
+
+.final{
+background-color: #353330;
+text-align: center;
+overflow: hidden;
+background-image: url(../images/bakery-light-1.png);
+height: 50vh;
+    background-position: center top 60px;
+    background-repeat: no-repeat;
+    background-size: 350px;
+
+}
+.fin-img{
+   margin-top: 180px;
+}
+.final p{
+    font-family: 'Alegreya Sans', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 28px;
+    color: rgb(119, 119, 119)
+}
+/* .final .fin-img img{
+    width: 100%;
+    padding: ;
+} */

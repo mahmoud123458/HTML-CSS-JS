@@ -1,0 +1,790 @@
+body{
+  font-family: 'Raleway', sans-serif;
+ 
+  
+}
+
+/* position submenu */
+.dropdown-submenu {
+    position: relative;
+  padding: 5px;
+
+  }
+  
+  .dropdown-submenu .dropdown-menu {
+    top: 0;
+    right: 100%;
+    margin-top: -1px;
+    /* display: none; */
+
+  }
+  
+  /* show on hover */
+  .dropdown-submenu:hover .dropdown-menu {
+    display: block;
+  }
+
+  .my-nav{
+    background-color: #000000;
+    /* font-size: 16px; */
+  }
+.my-ul li,.my-ul div{
+  font-size: 16px;
+  padding: 5px;
+}
+.logo{
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 700;
+  font-family: "Raleway", sans-serif;
+}
+.my-ul .nav-link {
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  line-height: 23px;
+  font-weight: 400;
+}
+
+.my-ul .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #fff;
+  transition: width 0.3s ease;
+}
+
+.my-ul .nav-link:hover::after,
+.my-ul .nav-link.active::after {
+  width: 100%;
+}
+
+.my-ul .dropdown-toggle::after {
+  border: none !important; /* يشيل سهم bootstrap لو عايز */
+}
+
+/* امنع الخط الافتراضي */
+.my-ul .dropdown > .nav-link::after {
+  width: 0 !important;
+}
+
+.my-ul .dropdown > .nav-link:hover::after{
+  width: 100% !important;
+}
+
+.header{
+  background-image: url(../images/hero-img.jpg);
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.header::before{
+  content: "";
+  position: absolute;
+  inset: 0; /* بدل top/left/right/bottom */
+  background: rgba(0,0,0,0.5);
+  z-index: 1;
+  
+}
+.header .content{
+  position: relative;
+  z-index: 2;
+
+}
+
+.header .content h1{
+  color: #fff;
+  font-size: 64px;
+  line-height: 77px;
+  font-weight: 700;
+  font-family: "Raleway", sans-serif;
+}
+.header .content h2{
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+  "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+  "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 54px;
+  font-style: normal;
+  color: #ffff;
+}
+
+.about{
+  margin-top: 40px;
+  
+}
+.about .info{
+    position: relative;
+ 
+}
+
+.about .info .content{
+  position: absolute;
+  left: 50%;
+  top: 30px;
+}
+.about .info .content span,.about .info .content p{
+  
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 700;
+    color: #4e4e4e;
+
+}
+
+.about .info .content p{
+  font-weight: 400;
+ 
+}
+
+.skills{
+  width: 110%;
+  position: relative;
+  top: 0;
+  left: 0;
+}
+.skills .skill {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.skills span {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.progress {
+  height: 10px;
+  background: #e9ecef;
+  border-radius: 0;
+}
+
+.progress-bar {
+  background-color: #0078ff; /* لون DevFolio الأزرق */
+  font-size: 10px;
+  line-height: 10px;
+  text-align: right;
+  padding-right: 5px;
+}
+
+.para{
+  position: relative;
+  left: 40px;
+  top: 0;
+}
+.special{
+position: relative;
+left: 95%;
+bottom: -30px;
+}
+.para h2{
+  margin-bottom: 20px;
+}
+.para h2::after{
+  content: '';
+  height: 3px;
+  width: 65px;
+  background-color: #0078ff;
+  position: absolute;
+  top: 40px;
+  left: 0;
+
+}
+.para p{
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+  "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+  "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 27px;
+  color: #4e4e4e;
+}
+
+.resume h2::after{
+  content: '';
+  height: 3px;
+  width: 50px;
+  position: absolute;
+  left: 48%;
+  top: 80px;
+  background-color: #0078ff;
+}
+
+.resume .item::after{
+content: '';
+height: 90%;
+width: 3px;
+position: absolute;
+left: -18px;
+top: 20px;
+background-color: #0078ff;
+}
+.resume .item::before{
+  content: '';
+  height: 20px;
+  width: 20px;
+  position: absolute;
+  left: -26px;
+  top: -5;
+  background-color: transparent;
+  border: 3px #0078ff solid;
+  border-radius: 50%;
+  }
+
+  .resume .item2::after{
+    content: '';
+    height: 48%;
+    width: 3px;
+    position: absolute;
+    left: -18px;
+    top: 20px;
+    background-color: #0078ff;
+    }
+    .resume .item2::before{
+      content: '';
+      height: 20px;
+      width: 20px;
+      position: absolute;
+      left: -26px;
+      top: -5;
+      background-color: transparent;
+      border: 3px #0078ff solid;
+      border-radius: 50%;
+      }
+
+      .resume .item3::after{
+        content: '';
+        height:44.5%;
+        width: 3px;
+        position: absolute;
+        left: -18px;
+        bottom: 10px;
+        /* top: 20px;  */
+        background-color: #0078ff;
+        }
+        .resume .item3::before{
+          content: '';
+          height: 20px;
+          width: 20px;
+          position: absolute;
+          left: -26px;
+          top: -5;
+          background-color: transparent;
+          border: 3px #0078ff solid;
+          border-radius: 50%;
+          }
+
+          .resume .item4::after{
+            content: '';
+            height: 43%;
+            width: 3px;
+            position: absolute;
+            left: -18px;
+            top: 20px;
+            background-color: #0078ff;
+            }
+            .resume .item4::before{
+              content: '';
+              height: 20px;
+              width: 20px;
+              position: absolute;
+              left: -26px;
+              top: -5;
+              background-color: transparent;
+              border: 3px #0078ff solid;
+              border-radius: 50%;
+              }
+
+              .resume .item5::after{
+                content: '';
+                height: 43%;
+                width: 3px;
+                position: absolute;
+                left: -18px;
+                bottom: 10px;
+                background-color: #0078ff;
+                }
+                .resume .item5::before{
+                  content: '';
+                  height: 20px;
+                  width: 20px;
+                  position: absolute;
+                  left: -26px;
+                  top: -5;
+                  background-color: transparent;
+                  border: 3px rgb(0, 120, 255) solid;
+                  border-radius: 50%;
+                  }
+
+
+
+    
+
+        .resume .italic{
+          font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+          "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 24px;
+          font-style: italic;
+          color: #4e4e4e;
+          }
+          
+          .resume .normal{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+          "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 24px;
+          font-style: normal;
+          color: #4e4e4e;
+          }
+
+          .resume h2,.resume h3{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 38px;
+            font-style: normal;
+            color: #0a090f;
+          }
+
+          .resume h3{
+            font-size: 26px;
+            line-height: 31px;
+          }
+
+
+          .services h2::after{
+            content: '';
+            height: 3px;
+            width: 50px;
+            position: absolute;
+            left: 48%;
+            top: 80px;
+            background-color: #0078ff;
+          }
+
+          .services span{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 24px;
+            font-style: normal;
+            color: #0a090f;
+          }
+
+          .services p{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 24px;
+            font-style: normal;
+            color: #4e4e4e;
+          }
+
+          .statistics{
+            margin-top: 40px;
+            height: 400px;
+            width: 100%;
+            background-image:linear-gradient(rgba(0, 120, 255,0.7)),url(../images/stats-bg.jpg);
+            background-position: center center;
+            background-size: cover;
+            background-repeat: no-repeat;
+          
+          }
+          .statistics p{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 24px;
+            font-style: normal;
+          }
+
+          .statistics span{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 72px;
+            font-style: normal;
+          }
+
+          
+
+.portfolio h2{
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 38px;
+            font-style: normal;
+            color: #0a090f;
+}
+          .portfolio h2::after{
+            content: '';
+            height: 3px;
+            width: 50px;
+            position: absolute;
+            left: 48%;
+            top: 80px;
+            background-color: #0078ff;
+          }
+
+          .portfolio ul{
+            list-style: none;
+            margin-top: 20px;
+          }
+          .portfolio li{
+            padding: 20px;
+          }
+          .portfolio a{
+            text-decoration: none;
+            color: #4e4e4e;
+            transition: color 0.5s;
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 16px;
+            font-style: normal;
+            text-transform: uppercase;
+          }
+
+          .portfolio a:hover{
+            color: #0078ff;
+          }
+
+          .portfolio p{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 24px;
+            font-style: normal;
+            color: #4e4e4e;
+
+          }
+
+          .portfolio .layer{
+            padding: 15px;
+            position: absolute;
+            left: 20px;
+            bottom: -50px;
+            width: 90%;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.9);
+            transform: translateY(100%);
+            opacity: 0;
+            transition: all 0.5s ease;
+            
+            
+
+          }
+         .portfolio .my-img{
+          overflow: hidden;
+          position: relative;
+         }
+
+          .portfolio .my-img:hover .layer{
+          transform: translateY(-100%);
+            opacity: 1;
+          }
+          .portfolio .layer span{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 22px;
+            font-style: normal;
+            color: #0a090f;
+            
+          }
+          .portfolio .layer p{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 24px;
+            font-style: normal;
+            color: #4e4e4e;
+            
+          }
+
+          .price h2{
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 38px;
+            font-style: normal;
+            color: #0a090f;
+            }
+
+          .price h2::after{
+            content: '';
+            height: 3px;
+            width: 50px;
+            position: absolute;
+            left: 48%;
+            top: 80px;
+            background-color: #0078ff;
+          }
+          .price p{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 24px;
+            font-style: normal;
+            color: #4e4e4e;
+
+          }
+
+          .price .my-div{
+            border-bottom: rgba(78, 78, 78, 0.6) 1px dashed;
+            padding: 5px;
+          }
+          .price .my-div h3{
+            font-family: "Raleway", sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 24px;
+            font-style: normal;
+            color: #0a090f;
+          }
+
+          .price .my-div span{
+            font-family: "Raleway", sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 22px;
+            font-style: normal;
+            color: #0078ff;
+          }
+
+
+          .ask .right ol li::marker{
+            font-family: "Raleway", sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 24px;
+            font-style: normal;
+            color: #0078ff;
+          }
+
+          .ask .right ol li{
+            font-family: "Raleway", sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 24px;
+            font-style: normal;
+            color: #0a090f;
+          }
+
+          .ask .left h4{
+            font-family: "Raleway", sans-serif;
+            font-size: 24px;
+            font-weight: 400;
+            line-height: 41px;
+            font-style: normal;
+            color: #0a090f;
+          }
+
+          .ask .left h3{
+            font-family: "Raleway", sans-serif;
+            font-size: 34px;
+            font-weight: 700;
+            line-height: 24px;
+            font-style: normal;
+            color: #0a090f;
+          }
+
+          .ask .left p{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 24px;
+            font-style: normal;
+            color: #4e4e4e;
+          }
+
+          .slide{
+            margin-top: 40px;
+            height: 400px;
+            width: 100%;
+            background-image:linear-gradient(rgba(0, 120, 255,0.7)),url(../images/testimonials-bg.jpg);
+            background-position: center center;
+            background-size: cover;
+            background-repeat: no-repeat;
+          
+          }
+          .slide .name{
+            font-family: "Raleway", sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 24px;
+            font-style: normal;
+          }
+          .slide .job{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";            font-size: 34px;
+            font-weight: 400;
+            line-height: 24px;
+            font-size: 16px;
+            font-style: normal;
+            color: rgba(255, 255, 255, 0.7);
+          }
+          .slide p{
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+            "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+            "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";            font-size: 34px;
+            font-weight: 400;
+            line-height: 24px;
+            font-size: 16px;
+            font-style: normal;
+            color: rgba(255, 255, 255, 1);
+          }
+
+          .slide .my-con{
+            top: 150px;
+          }
+
+          .contact h2{
+                      font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+                      "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+                      "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+                      font-size: 32px;
+                      font-weight: 700;
+                      line-height: 38px;
+                      font-style: normal;
+                      color: #0a090f;
+                       }
+                    .contact h2::after{
+                      content: '';
+                      height: 3px;
+                      width: 50px;
+                      position: absolute;
+                      left: 48%;
+                      top: 80px;
+                      background-color: #0078ff;
+                    }
+
+                    .contact p{
+                      font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+                      "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+                      "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+                      font-size: 16px;
+                      font-weight: 400;
+                      line-height: 24px;
+                      font-style: normal;
+                      color: #4e4e4e;
+          
+                    }
+
+
+                    .contact-2 h3{
+                      font-size: 24px;
+                      font-weight: 600;
+                      margin-bottom: 20px;
+                    }
+                    
+                    .contact-2 .form-control{
+                      border-radius: 0;
+                      box-shadow: none;
+                      padding: 10px;
+                    }
+                    
+                    .contact-2 .form-control:focus{
+                      border-color: #0078ff;
+                      box-shadow: none;
+                    }
+                    
+                    .contact-2 button{
+                      background: #0078ff;
+                      border: none;
+                      border-radius: 50px;
+                      transition: 0.3s;
+                    }
+                    
+                    .contact-2 button:hover{
+                      background: #0056b3;
+                    }
+                    
+                    .contact-2 ul li{
+                      margin-bottom: 10px;
+                    }
+
+                    .foot{
+                      height: 140px;
+                      background-color: #0078ff;
+                    }
+
+                    .foot h3{
+                      font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+                      "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+                      "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+                      font-size: 14px;
+                      font-weight: 400;
+                      line-height: 21px;
+                      font-style: normal;
+                      color: rgba(255, 255, 255, 0.8);
+                    }
+
+                    .foot .specia{
+                      color: white;
+                      font-weight: 700;
+                    }
+
+                    .foot .end{
+                      font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+                      "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+                      "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+                      font-size: 13px;
+                      font-weight: 400;
+                      line-height: 20px;
+                      font-style: normal;
+                      color: rgb(255, 255, 255);
+                    }
+                    .foot p{
+                      font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+                      "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+                      "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+                      font-size: 13px;
+                      font-weight: 400;
+                      line-height: 20px;
+                      font-style: normal;
+                      color: rgba(255, 255, 255, 0.8);
+                    }

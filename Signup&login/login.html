@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Login System</title>
+
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+
+
+    <section class="d-flex justify-content-center align-items-center vh-100 bg-dark">
+
+        <div class="card w-25 text-center h-50 bg-dark text-white">
+            <div class="card-body ">
+              <h5 class="card-title text-info fs-3">Smart Login System</h5>
+              <div class="py-3 mb-1 mt-3">
+              <input id="loginEmail" type="email" placeholder="Enter your email" class="w-100 my-2 py-1 bg-dark focus-ring-info text-light border-light border-1 rounded-2">
+              <input id="loginPassword" type="password" placeholder="Enter password" class="w-100 my-2 py-1 bg-dark focus-ring-info text-light border-light border-1 rounded-2">
+
+              <p id="loginMsg" class="text-danger d-none mt-2">
+                Incorrect Email or Password
+            </p>
+              </div>
+             
+              <button onclick="login()" class="btn btn-outline-info w-100 mb-3 mt-0">
+                Login
+            </button>
+              <a href="index.html" class="text-decoration-none text-light ">You don't have an account? SignUp</a>
+
+            </div>
+          </div>
+
+    </section>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
